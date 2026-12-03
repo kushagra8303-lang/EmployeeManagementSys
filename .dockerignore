@@ -1,0 +1,32 @@
+# Build outputs
+build/
+.gradle/
+*.jar
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitattributes
+.gitignore
+
+# Gradle wrapper
+gradlew
+gradlew.bat
+gradle/
+
+# Environment / secrets
+*.env
+atlas-credentials.env
+
+# Logs
+*.log
