@@ -19,11 +19,6 @@ Thumbs.db
 .gitattributes
 .gitignore
 
-# Gradle wrapper
-gradlew
-gradlew.bat
-gradle/
-
 # Environment / secrets
 *.env
 atlas-credentials.env
